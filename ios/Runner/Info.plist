@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- ios/Runner/Info.plist -->
+<!-- Bu dosyayı mevcut Info.plist'inize birleştirin.          -->
+<!-- Aşağıdaki key/string çiftlerini <dict> içine ekleyin.   -->
+<plist version="1.0">
+<dict>
+
+    <!-- Mikrofon -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Mors kodu ses sinyallerini dinlemek için mikrofona erişim gereklidir.</string>
+
+    <!-- Kamera (fener algılama) -->
+    <key>NSCameraUsageDescription</key>
+    <string>Fener ışığı ile gönderilen mors kodunu algılamak için kameraya erişim gereklidir.</string>
+
+    <!-- Fotoğraf Kütüphanesi (dosya paylaşımı) -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Kaydedilen ses dosyalarını paylaşmak için kullanılır.</string>
+
+    <!-- Dosya erişimi -->
+    <key>UIFileSharingEnabled</key>
+    <true/>
+    <key>LSSupportsOpeningDocumentsInPlace</key>
+    <true/>
+
+    <!-- Desteklenen dosya türleri -->
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeName</key>
+            <string>WAV Audio</string>
+            <key>LSHandlerRank</key>
+            <string>Alternate</string>
+            <key>LSItemContentTypes</key>
+            <array>
+                <string>com.microsoft.waveform-audio</string>
+                <string>public.audio</string>
+            </array>
+        </dict>
+    </array>
+
+    <!-- Flutter arka plan ses modu -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>audio</string>
+    </array>
+
+    <!-- Minimum iOS sürümü -->
+    <key>MinimumOSVersion</key>
+    <string>12.0</string>
+
+</dict>
+</plist>
